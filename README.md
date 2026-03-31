@@ -1,7 +1,7 @@
 # Loan Risk and Financial Assessment
 
 ---
-### Table of Content
+### Table of Contents
 - [Project Objective](#project-objective)
 - [Data Source](#data-source)
 - [Tools](#tools)
@@ -18,7 +18,7 @@ The primary objective of the Project is to provide a comprehensive and user-frie
 ![Loan Analysis 2](https://github.com/user-attachments/assets/e0e01778-462b-423c-9b47-a09fbf33bfa6)
 
 ### Data Source
-Bank-Loan-Financial-Analysis: The primary data set used for this analysis is the "financial_loan.csv", which contains all detailed informations for the analysis.
+Bank-Loan-Financial-Analysis: The primary data set used for this analysis is the "financial_loan.csv", which contains all detailed information for the analysis.
 
 ---
 ### Tools
@@ -53,17 +53,17 @@ Pivot table function was used to analyze the data to answer questions.
 ###  Results and Findings
 
 ---
-#### Genetal KPIs
+#### General KPIs
 1. Total loan application is 38576
 2. Total amount funded is $473.1M
-3. Total amount recieved is $435.8M
+3. Total amount received is $435.8M
 4. Average interest rate is %12.05
 5. Average DTI is %13.33
-6. December is the month with the most loan application, while February is the month with the least loan application
-7. Employees who have worked 10+ years are the employee with rhe most appliations
-8. Debt consolidation is the purpose of most loan application
-9. CA is the state with the most application, with a total of 6894 applications.
-10. Loans with a duration of 36 months, makes up 73% of loan applications.
+6. December is the month with the most loan applications, while February is the month with the fewest loan applications
+7. Employees who have worked 10+ years are the employees with the most applications
+8. Debt consolidation is the purpose of most loan applications
+9. CA is the state with the most applications, with a total of 6894 applications.
+10. Loans with a duration of 36 months make up 73% of loan applications.
 
 #### Good Loan KPIs
 - Total loan application is 33243
