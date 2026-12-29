@@ -1,0 +1,115 @@
+{
+ "total_loans": 38576,
+ "resolved": 37478,
+ "current": 1098,
+ "funded_all": 435757075,
+ "received_all": 473070933,
+ "funded_resolved": 416890575,
+ "co_rate_loans": 0.14229681413095682,
+ "co_rate_dollars": 0.1571928676967571,
+ "fully_paid_net": 60227906,
+ "charged_off_net": -28247462,
+ "resolved_net": 31980444,
+ "resolved_net_pct": 0.07671184219024381,
+ "profit_absorbed": 0.4690095318937371,
+ "co_cash_back": 0.5689531066585943,
+ "t60_co_excl_current": 0.24997294665079536,
+ "t60_co_if_current_repaid": 0.22342586323628977,
+ "t60_share_funded": 0.34505301541057865,
+ "t60_share_losses": 0.5588655047192431,
+ "avg_rate_all": 0.12048831397760268,
+ "avg_dti_all": 0.13327433119037743,
+ "auc": {
+  "Grade only": 0.659385401545002,
+  "Grade + term": 0.6761663339900457,
+  "Grade + term + income + DTI + loan size": 0.6889021023434261,
+  "All origination-time features": 0.6984027633761923
+ },
+ "deciles": {
+  "1": {
+   "loans": 1125,
+   "charged_off": 29
+  },
+  "2": {
+   "loans": 1124,
+   "charged_off": 77
+  },
+  "3": {
+   "loans": 1124,
+   "charged_off": 90
+  },
+  "4": {
+   "loans": 1125,
+   "charged_off": 101
+  },
+  "5": {
+   "loans": 1124,
+   "charged_off": 122
+  },
+  "6": {
+   "loans": 1124,
+   "charged_off": 152
+  },
+  "7": {
+   "loans": 1125,
+   "charged_off": 176
+  },
+  "8": {
+   "loans": 1124,
+   "charged_off": 210
+  },
+  "9": {
+   "loans": 1124,
+   "charged_off": 250
+  },
+  "10": {
+   "loans": 1125,
+   "charged_off": 393
+  }
+ },
+ "top20_capture": 0.401875,
+ "scenarios": [
+  {
+   "name": "Decline grades F and G",
+   "loans": 1253,
+   "funded": 23342575,
+   "co_principal": 7831575,
+   "received": 25535784
+  },
+  {
+   "name": "Decline all small-business loans",
+   "loans": 1703,
+   "funded": 22780525,
+   "co_principal": 6668975,
+   "received": 22139069
+  },
+  {
+   "name": "Decline small-business 60-month loans",
+   "loans": 500,
+   "funded": 8838600,
+   "co_principal": 3541775,
+   "received": 8055831
+  },
+  {
+   "name": "Decline loans above $20K",
+   "loans": 4204,
+   "funded": 111127700,
+   "co_principal": 22491675,
+   "received": 117670917
+  },
+  {
+   "name": "Decline grade A 60-month loans",
+   "loans": 380,
+   "funded": 3888375,
+   "co_principal": 343100,
+   "received": 3667126
+  },
+  {
+   "name": "Decline ALL 60-month loans",
+   "loans": 9241,
+   "funded": 143849350,
+   "co_principal": 36623700,
+   "received": 154161561
+  }
+ ]
+}
